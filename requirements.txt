@@ -1,0 +1,5 @@
+opencv-python
+pytesseract
+deep-translator
+streamlit
+Pillow
